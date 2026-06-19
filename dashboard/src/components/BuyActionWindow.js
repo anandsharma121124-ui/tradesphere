@@ -10,7 +10,7 @@ const BuyActionWindow = ({ uid }) => {
 
   const handleBuyClick = async () => {
   try {
-    await axios.post("https://zerodha-pro.onrender.com/newOrder", {
+    await axios.post("https://tradesphere-twxb.onrender.com/newOrder", {
       name: uid,
       qty: stockQuantity,
       price: stockPrice,

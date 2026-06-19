@@ -12,7 +12,7 @@ function Signup() {
     e.preventDefault();
     try {
         const res = await axios.post(
-            "https://zerodha-pro.onrender.com/api/auth/signup",
+            "https://tradesphere-twxb.onrender.com/api/auth/signup",
             {
                 name,
                 email,
@@ -20,7 +20,7 @@ function Signup() {
             }
         );
         localStorage.setItem("token", res.data.token);
-        window.location.href = "https://zerodha-pro-abyg.vercel.app";
+        window.location.href = "tradesphere-q7wx.vercel.app";
     } catch (err) {
         alert("Email already exists!");
     }

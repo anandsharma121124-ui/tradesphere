@@ -10,12 +10,12 @@ function Login() {
     const handleLogin = async (e) => {
         e.preventDefault();
         try {
-            const res = await axios.post("https://zerodha-pro.onrender.com/api/auth/login", {
+            const res = await axios.post("https://tradesphere-twxb.onrender.com/api/auth/login", {
                 email,
                 password
             });
             localStorage.setItem("token", res.data.token);
-            window.location.href = "https://zerodha-pro-abyg.vercel.app";
+            window.location.href = "tradesphere-q7wx.vercel.app";
 
         } catch (err) {
             alert("Invalid email or password!");
