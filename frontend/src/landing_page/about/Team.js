@@ -12,20 +12,19 @@ function Team() {
       >
         <div className="col-5 p-3 text-center mb-5">
           <img
-            src="media/images/akashPro.png"
+            src="media/images/anandpro.png"
             style={{ borderRadius: "100%", width: "50%" }}
           /> 
-          <h4 className="mt-3">Akash</h4>
+          <h4 className="mt-3">Anand</h4>
           <h6 className="mt-3">Full Stack Devloper</h6>
         </div>
         <div className="col-6 p-2 mb-5" style={{fontSize: "0.9em", lineHeight: "1.8"}}>
           <p>
-            Akash is a final-year BCA student and full-stack web developer based in Noida. He loves building real-world web applications from scratch using the MERN stack.
+            Hi, I'm Anand — a passionate and detail-oriented Full Stack Software Developer with a strong foundation in building modern, scalable, and user-centric web applications from the ground up.
           </p>
           <p>
-            With hands-on experience in React, Node.js, Express and MongoDB, he has developed multiple projects independently.
+            My journey into software development began not with a textbook, but with curiosity — a desire to understand how the digital world works behind the scenes. That curiosity quickly turned into a craft, and today I bring that same energy to every line of code I write, every architecture decision I make, and every product I help ship.
           </p>
-          <p>Currently seeking a web development internship to grow and contribute to impactful products.</p>
           <p>
             Connect on{" "}
             <a href="" style={{ textDecoration: "none" }}>

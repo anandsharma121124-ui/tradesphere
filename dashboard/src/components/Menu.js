@@ -19,9 +19,9 @@ const Menu = () => {
 
   return (
     <div className="menu-container">
-      <a href="https://zerodha-pro-o7fx.vercel.app">
-         <img src="logo.png" style={{ width: "60px" }} />
-      </a>
+      <Link to="/" style={{ textDecoration: "none" }}>
+        <img src="logo.png" style={{ width: "60px" }} />
+      </Link>
       <div className="menus">
         <ul>
           <li>

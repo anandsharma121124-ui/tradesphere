@@ -11,7 +11,7 @@ const supportData = [
     ],
   },
   {
-    title: "Your TradeSphere Account",
+    title: "Your tradesphere Account",
     links: [
       "Your Profile",
       "Account modification",
